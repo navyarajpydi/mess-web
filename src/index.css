@@ -548,7 +548,7 @@ textarea {
 .auth-hero {
   background: var(--primary);
   color: #f6f3ec;
-  padding: 56px clamp(28px, 6vw, 72px);
+  padding: 36px clamp(28px, 5vw, 64px);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -570,32 +570,32 @@ textarea {
 
 .auth-hero h1 {
   font-family: var(--font-display);
-  font-size: clamp(34px, 4.2vw, 52px);
+  font-size: clamp(32px, 3.8vw, 48px);
   line-height: 1.08;
   letter-spacing: -0.025em;
   max-width: 14ch;
-  margin-top: 24px;
+  margin-top: 20px;
 }
 
 .auth-hero-copy {
-  margin-top: 18px;
-  font-size: 16px;
-  color: rgba(246, 243, 236, 0.8);
+  margin-top: 14px;
+  font-size: 15px;
+  color: rgba(246, 243, 236, 0.82);
   max-width: 44ch;
 }
 
 .hero-points {
   display: grid;
-  gap: 14px;
-  margin-top: 40px;
+  gap: 10px;
+  margin-top: 26px;
   max-width: 420px;
 }
 
 .hero-point {
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 14px;
-  padding: 14px 16px;
+  border-radius: 12px;
+  padding: 12px 15px;
 }
 
 .hero-point strong {
@@ -613,7 +613,7 @@ textarea {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 40px 24px;
+  padding: 28px 24px;
 }
 
 .auth-card {
@@ -622,7 +622,7 @@ textarea {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 32px;
+  padding: 28px 30px;
   box-shadow: var(--shadow-md);
 }
 

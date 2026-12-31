@@ -1,4 +1,4 @@
-const CORE_API_URL = import.meta.env.VITE_CORE_API_URL || 'http://localhost:4001';
+const CORE_API_URL = import.meta.env.VITE_CORE_API_URL || '';
 
 async function request(path, { method = 'GET', body, token } = {}) {
   const headers = { 'Content-Type': 'application/json' };

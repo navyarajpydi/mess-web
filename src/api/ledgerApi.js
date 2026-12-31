@@ -1,4 +1,4 @@
-const LEDGER_API_URL = import.meta.env.VITE_LEDGER_API_URL || 'http://localhost:4002';
+const LEDGER_API_URL = import.meta.env.VITE_LEDGER_API_URL || '';
 
 async function request(path, { method = 'GET', body, token } = {}) {
   const headers = { 'Content-Type': 'application/json' };
